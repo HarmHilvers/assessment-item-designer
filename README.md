@@ -4,6 +4,19 @@ Assessment Item Designer is an Agent Plugin that helps instructors, professors, 
 
 Release **2026.13** uses manifest version **2026.13.0**.
 
+## Copy-paste install prompt
+
+Copy and paste this message to your agent to have it install the skill for you.
+
+```text
+Install the assessment-item-designer skill for me from
+https://github.com/HarmHilvers/assessment-item-designer.git.
+
+The skill is in skills/assessment-item-designer/. Install that complete
+folder, including its references and scripts, in your application's
+skills directory using its supported installation method.
+```
+
 ## Try it in 5 minutes
 
 Want to see the workflow before using your own course material? Start with the included [5-minute quickstart](examples/quickstart/README.md).

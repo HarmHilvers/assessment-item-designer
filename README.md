@@ -2,7 +2,9 @@
 
 Assessment Item Designer is an Agent Plugin that helps instructors, professors, and examinators create and review multiple-choice and essay questions grounded in learning outcomes and course materials. It combines assessment blueprints, independent AI review, and instructor approval to support alignment, clarity, and answer quality.
 
-Release **2026.13** uses manifest version **2026.13.0**.
+Assessment Item Designer works with OpenAI Codex and Claude Code. It requires an environment that supports isolated subagents, file access, and Python 3.9 or newer.
+
+Release **2026.13** uses manifest version **2026.13.1**.
 
 ## Copy-paste install prompt
 
@@ -29,7 +31,7 @@ The example gives you:
 
 The first milestone is an **assessment blueprint**, not an instant finished exam. Review the proposed blueprint and explicitly approve it before the skill generates and reviews final items.
 
-If Assessment Item Designer is already installed in a compatible ChatGPT/Codex environment:
+If Assessment Item Designer is already installed in a compatible ChatGPT, Codex, or Claude Code environment:
 
 1. add `examples/quickstart/learning-outcomes.md` and `examples/quickstart/course-material.md` to a new task or chat;
 2. paste the text from `examples/quickstart/request.md`;
@@ -85,7 +87,7 @@ Installation depends on your AI application. The [Agent Plugins standard](https:
 
 This package follows Agent Plugins 1.0.0, with `plugin.json` at the root and its skill under `skills/assessment-item-designer/`. Install the repository or a downloaded copy through your application's Agent Plugins installation flow. See the [compatible clients and their setup instructions](https://agent-plugins.org/compatible-clients).
 
-For direct skill installation in Codex, use the command below.
+The [installation prompt](#copy-paste-install-prompt) works for both Codex and Claude Code. For manual installation in [Claude Code](https://code.claude.com/docs/en/skills), copy the entire `skills/assessment-item-designer/` folder to `~/.claude/skills/assessment-item-designer/`.
 
 Install with Codex's built-in skill installer:
 
@@ -101,7 +103,7 @@ This installs the skill into `~/.codex/skills/assessment-item-designer/`. The de
 $assessment-item-designer Help me create a grounded assessment.
 ```
 
-The workflow requires an application that can run fresh subagents, read and write assessment files, and execute Python 3. For other applications, consult their installation documentation and verify these capabilities before use.
+The workflow requires an application that can run fresh subagents, read and write assessment files, and execute Python 3.9 or newer. For other applications, consult their installation documentation and verify these capabilities before use.
 
 ## Research basis and limitations
 

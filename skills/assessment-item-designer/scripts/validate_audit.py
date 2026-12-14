@@ -21,7 +21,7 @@ from typing import Any, Iterable
 
 
 RELEASE = "2026.13"
-MANIFEST_VERSION = "2026.13.0"
+MANIFEST_VERSION = "2026.13.1"
 REVIEW_MODES = {"standard", "high_assurance"}
 ESCALATION_TRIGGERS = {
     "item_judge_key_disagreement",

@@ -50,7 +50,7 @@ Required fields:
 ```json
 {
   "release": "2026.13",
-  "manifest_version": "2026.13.0",
+  "manifest_version": "2026.13.1",
   "assessment_language": "en",
   "created_at": "ISO-8601 timestamp",
   "research_basis": {
@@ -369,7 +369,7 @@ Justifications should be one or two short sentences and normally no more than 50
 
 ## Schema version
 
-Release/schema 2026.13 uses manifest version 2026.13.0. Earlier audit schemas, including 2026.12, 2026.11, 2026.10, 2026.9 and 2026.8, are rejected without automatic migration; their review requirements must not be silently relabeled.
+Release/schema 2026.13 uses manifest version 2026.13.1. Earlier audit schemas, including 2026.12, 2026.11, 2026.10, 2026.9 and 2026.8, are rejected without automatic migration; their review requirements must not be silently relabeled.
 
 ## Deterministic validation boundary
 

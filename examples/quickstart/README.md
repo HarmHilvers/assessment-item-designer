@@ -14,7 +14,7 @@ Create a two-item multiple-choice assessment for first-year business students us
 
 ## Try it
 
-1. Make sure Assessment Item Designer is installed in a compatible ChatGPT/Codex environment.
+1. Make sure Assessment Item Designer is installed in a compatible ChatGPT, Codex, or Claude Code environment.
 2. Start a new task or chat.
 3. Add `learning-outcomes.md` and `course-material.md`.
 4. Copy the text from `request.md` into the conversation.
